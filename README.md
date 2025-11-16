@@ -1,0 +1,1 @@
+O desafio se trata de um sistema bancário básico que permite ao usuário realizar operações como depósito, saque, exibir extrato, criar usuários, criar contas e listar contas. Ele controla saldo, registra movimentações e aplica regras como limite de saque e quantidade máxima de saques por dia.
